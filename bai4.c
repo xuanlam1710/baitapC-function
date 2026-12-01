@@ -21,7 +21,7 @@ int main(){
 	if(kq == 0){
 		printf("%d lon hon %d", x, y);
 	}
-	else if(x < y){
+	else if(kq == 1){
 		printf("%d nho hon %d", x, y);
 	}
 	else{
