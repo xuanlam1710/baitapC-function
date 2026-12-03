@@ -1,3 +1,4 @@
+// baimodau
 #include<stdio.h>
 
 int giai_thua(int n){
