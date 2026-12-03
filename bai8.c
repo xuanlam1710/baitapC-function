@@ -1,19 +1,23 @@
 #include<stdio.h>
 #include<math.h>
 
-int tong(int x){
-	int sum = 0;
-	sum = sum + pow(x, 2);
+int tong(int x[]){
+	int sum = 0, i;
+	for(i = 0; i < 10; i++){
+		sum = sum + pow(x[i], 2);
+	}
 	return sum;
+
 }
 
 int main(){
-	int x, i, kq;
-	for(i = 1; i <= 10; i++){
-		printf("nhap x%d = ", i);
-		scanf("%d", &x);
-		kq = tong(x);
+	int x[10], i, kq ;
+	
+	for(i = 0; i < 10; i++){
+		printf("Nhap x%d: ", i + 1);
+		scanf("%d", &x[i]);
 	}
+	kq = tong(x);
 	printf("ket qua: %d", kq);
 	return 0;
 }
